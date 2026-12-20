@@ -1,0 +1,16 @@
+{
+    "FileVersion": 3,
+    "Version": 2,
+    "VersionName": "1.1",
+    "FriendlyName": "Map Reports",
+    "Description": "Identify props, capture level views, mark visual issues and save local agent-readable reports.",
+    "CreatedBy": "b7216309-jpg",
+    "DocsURL": "https://github.com/b7216309-jpg/MapReports#readme",
+    "SupportURL": "https://github.com/b7216309-jpg/MapReports/issues",
+    "Category": "Editor",
+    "EnabledByDefault": true,
+    "CanContainContent": false,
+    "Modules": [
+        { "Name": "MapReports", "Type": "Editor", "LoadingPhase": "PostEngineInit" }
+    ]
+}

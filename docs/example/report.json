@@ -1,0 +1,56 @@
+{
+	"schema_version": 1,
+	"id": "20261220-201640Z-37BE7BE240",
+	"status": "open",
+	"project": "Lab",
+	"captured_utc": "2026-12-20T20:16:40.895Z",
+	"map": "/Engine/Maps/Templates/Template_Default",
+	"mode": "editor",
+	"note": "The orange crate is floating above the loading bay floor. Lower it until both rails touch the ground.",
+	"camera_location_cm":
+	{
+		"x": -386,
+		"y": -164,
+		"z": 297
+	},
+	"camera_rotation_deg":
+	{
+		"pitch": -14.184180726817358,
+		"yaw": 23.019205440689202,
+		"roll": 0
+	},
+	"projection": "perspective",
+	"fov_deg": 72,
+	"width_px": 1014,
+	"height_px": 550,
+	"original": "original.png",
+	"annotated": "marked.png",
+	"annotation_coordinates": "pixels from top left, x right, y down",
+	"annotations": [
+		{
+			"shape": "ellipse",
+			"x": 393,
+			"y": 342,
+			"width": 232,
+			"height": 90
+		}
+	],
+	"target_prop":
+	{
+		"actor_label": "Cargo crate 07",
+		"actor_path": "/Engine/Maps/Templates/Template_Default.Template_Default:PersistentLevel.StaticMeshActor_259",
+		"actor_class": "/Script/Engine.StaticMeshActor",
+		"actor_guid": "A950A163-43C9-7C92-08AE-A6A67F5C49C4",
+		"actor_location_cm":
+		{
+			"x": 0,
+			"y": 0,
+			"z": 199
+		},
+		"component": "StaticMeshComponent0",
+		"mesh_asset": "/Engine/BasicShapes/Cube.Cube",
+		"x_px": 507,
+		"y_px": 275,
+		"method": "editor_hit_proxy"
+	}
+}
